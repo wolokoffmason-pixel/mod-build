@@ -1,0 +1,1 @@
+Bind up to 3 different keys to the same action. Client-only Fabric mod for Minecraft 26.3 "Dappled Forest".

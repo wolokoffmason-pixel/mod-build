@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "multibind",
+  "version": "${version}",
+  "name": "MultiBind",
+  "description": "Bind up to 3 different keys to the same action.",
+  "authors": ["You"],
+  "contact": {
+    "sources": "https://example.com/multibind"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.multibind.MultiBindMod"]
+  },
+  "mixins": [
+    "multibind.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "fabric-api": "*",
+    "minecraft": "~26.3-",
+    "java": ">=21"
+  }
+}

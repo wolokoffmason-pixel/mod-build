@@ -1,0 +1,13 @@
+{
+  "multibind.screen.title": "Extra Key Binds",
+  "multibind.button.extras": "Extra Binds...",
+  "multibind.slot.empty": "—",
+  "multibind.slot.press": "> Press a key <",
+  "multibind.hint.clear": "Press ESC to clear",
+  "multibind.column.action": "Action",
+  "multibind.column.primary": "Primary",
+  "multibind.column.alt1": "Alt 1",
+  "multibind.column.alt2": "Alt 2",
+  "multibind.button.done": "Done",
+  "multibind.button.reset_all": "Reset All Extras"
+}
